@@ -15,18 +15,18 @@ function togglemenu() {
 
 
 document.addEventListener("DOMContentLoaded", () => {
-  const countryInput = document.getElementById("countryInput");
+  const inputId = document.getElementById("inputId");
   const resultDiv = document.getElementById("result");
   const errorDiv = document.getElementById("error");
-  const getCoronaData = document.getElementById("getCoronaData");
+  const searchBtn = document.getElementById("searchBtn");
 
-  getCoronaData.addEventListener("click", () => {
+  searchBtn.addEventListener("click", () => {
     resultDiv.style.display = "none";
     errorDiv.textContent = "";
 
-    const country = countryInput.value.trim();
+    const Search = inputId.value.trim();
 
-    if (!country) {
+    if (!Search) {
       errorDiv.textContent = "Please Enter a food name";
       return;
     }
@@ -38,12 +38,12 @@ document.addEventListener("DOMContentLoaded", () => {
       .then((data) => {
         // ✅ Filter data based on input (case-insensitive)
         const filtered = data.filter(item =>
-          item.name.toLowerCase().includes(country.toLowerCase())
+          item.name.toLowerCase().includes(Search.toLowerCase())
         );
 
 
         if (filtered.length === 0) {
-          errorDiv.textContent = `No results found for "${country}"`;
+          errorDiv.textContent = `No results found for "${Search}"`;
           return;
         }
 
@@ -68,6 +68,8 @@ document.addEventListener("DOMContentLoaded", () => {
         resultDiv.style.flexWrap = "wrap";
         resultDiv.style.justifyContent = "center";
         resultDiv.style.gap = "20px";
+        resultDiv.style.paddingLeft = "20px";
+        resultDiv.style.paddingRight = "20px";
       })
       .catch((error) => {
         resultDiv.style.display = "none";
