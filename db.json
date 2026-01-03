@@ -4,63 +4,189 @@
   "food": [
     {
       "id": 1,
-      "name": "McDonald's Burger",
-      "img": "https://b.zmtcdn.com/data/pictures/1/21544661/22cde0c65c7afa92557454cf692de99e_o2_featured_v2.jpg",
-      "category": "Fast Food"
+      "name": "Burger King",
+      "img": "https://b.zmtcdn.com/data/pictures/0/21859530/6bee3be6c1c62416d7e6b18c94a306a3_o2_featured_v2.jpg",
+      "category": "Burger, Fast Food, Beverages"
     },
     {
       "id": 2,
-      "name": "Burger King",
-      "img": "https://b.zmtcdn.com/data/pictures/0/21859530/6bee3be6c1c62416d7e6b18c94a306a3_o2_featured_v2.jpg",
-      "category": "Fast Food"
+      "name": "Burger Farm",
+      "img": "https://b.zmtcdn.com/data/pictures/6/21962826/314f931997d771737c4c4f582163eb0c_o2_featured_v2.jpg",
+      "category": "Burger, Fast Food, Beverages"
     },
     {
       "id": 3,
-      "name": "Burger Farm",
-      "img": "https://b.zmtcdn.com/data/pictures/6/21962826/314f931997d771737c4c4f582163eb0c_o2_featured_v2.jpg",
-      "category": "Fast Food"
+      "name": "The Poutinerie Burger",
+      "img": "https://b.zmtcdn.com/data/dish_photos/39d/50cdbf432dd0dd16fe60ef6c8a8e139d.jpeg",
+      "category": "Burger, Fast Food, Beverages"
     },
     {
       "id": 4,
-      "name": "The Poutinerie Burger",
-      "img": "https://b.zmtcdn.com/data/dish_photos/39d/50cdbf432dd0dd16fe60ef6c8a8e139d.jpeg",
-      "category": "Fast Food"
+      "name": "Ajay's Burger",
+      "img": "https://b.zmtcdn.com/data/pictures/9/22126349/ccfd36a9a127425ed4f4874629bd13af_o2_featured_v2.jpg",
+      "category": "Burger, Fast Food, Beverages"
     },
     {
       "id": 5,
-      "name": "Ajay's Burger",
-      "img": "https://b.zmtcdn.com/data/pictures/9/22126349/ccfd36a9a127425ed4f4874629bd13af_o2_featured_v2.jpg",
-      "category": "Fast Food"
+      "name": "Al Baik Fast Food Burger",
+      "img": "https://b.zmtcdn.com/data/dish_photos/b48/2da429be6797dc29e4e68ebdf7f28b48.jpg",
+      "category": "Burger, Fast Food, Beverages"
     },
     {
       "id": 6,
-      "name": "Al Baik Fast Food Burger",
-      "img": "https://b.zmtcdn.com/data/dish_photos/b48/2da429be6797dc29e4e68ebdf7f28b48.jpg",
-      "category": "Fast Food"
+      "name": "Domino's Pizza",
+      "img": "https://b.zmtcdn.com/data/dish_photos/d17/14d8197b31ae36df0b697ba52b204d17.jpeg",
+      "category": "Pizza, Italian, Fast Food"
     },
     {
-      "id": 2,
-      "name": "Pizza",
-      "img": 250,
-      "category": "Fast Food"
+      "id": 7,
+      "name": "La Milano Pizzeria Pizza",
+      "img": "https://b.zmtcdn.com/data/dish_photos/8eb/fc4d281122126fd2e690e4380f5a58eb.jpeg",
+      "category": "Pizza, Italian, Fast Food"
     },
     {
-      "id": 3,
-      "name": "Pizza",
-      "img": 200,
-      "category": "Fast Food"
+      "id": 8,
+      "name": "Martino'z Pizza",
+      "img": "https://b.zmtcdn.com/data/pictures/1/21754671/ee1fd4906f1418eaefcf1d62e8dfdaf4_o2_featured_v2.jpg",
+      "category": "Pizza, Italian, Fast Food"
     },
     {
-      "id": 4,
-      "name": "Pizza",
-      "img": 300,
-      "category": "Fast Food"
+      "id": 9,
+      "name": "RP's Pizzeria Pizza",
+      "img": "https://b.zmtcdn.com/data/dish_photos/c2e/2fd295b8c20800071992fe7efb926c2e.jpeg",
+      "category": "Pizza, Italian, Fast Food"
     },
     {
-      "id": 5,
-      "name": "chciken",
-      "img": 300,
-      "category": "Fast Food"
+      "id": 10,
+      "name": "Puffizza Pizza",
+      "img": "https://b.zmtcdn.com/data/dish_photos/acf/564a923f18d91e366c1eddaa4374aacf.jpg",
+      "category": "Pizza, Italian, Fast Food"
+    },
+    {
+      "id": 11,
+      "name": "Theobroma Cake",
+      "img": "https://b.zmtcdn.com/data/dish_photos/f80/a6bdee50ef7f23c6b1ba13f35c5f7f80.jpg",
+      "category": "Bakery, Desserts"
+    },
+    {
+      "id": 12,
+      "name": "Cake JSK Live Cake",
+      "img": "https://b.zmtcdn.com/data/dish_photos/1e6/1429abb255898326fe01072db66c11e6.jpg",
+      "category": "Bakery, Desserts"
+    },
+    {
+      "id": 13,
+      "name": "Oven The Bakery Cake",
+      "img": "https://b.zmtcdn.com/data/dish_photos/56d/20344789dc672ccdd0bd73f4ae34656d.jpeg",
+      "category": "Bakery, Desserts"
+    },
+    {
+      "id": 14,
+      "name": "7Violettes Cake",
+      "img": "https://b.zmtcdn.com/data/dish_photos/0a4/1a3f7e283e6b5c69aa6b7682ed57d0a4.png",
+      "category": "Bakery, Desserts"
+    },
+    {
+      "id": 15,
+      "name": "CakeZone Patisserie",
+      "img": "https://b.zmtcdn.com/data/dish_photos/0a5/0c95753a859663476f881b503e5fd0a5.jpeg",
+      "category": "Bakery, Desserts"
+    },
+    {
+      "id": 16,
+      "name": "Live Cake Company",
+      "img": "https://b.zmtcdn.com/data/dish_photos/2b2/0eb7455ca01d8035425d2e49dfafd2b2.jpg",
+      "category": "Bakery, Desserts"
+    },
+    {
+      "id": 17,
+      "name": "New Freeze Land Sandwich",
+      "img": "https://b.zmtcdn.com/data/dish_photos/1e9/f24eef5c0e6fa4236a7096d6eb1be1e9.jpg",
+      "category": "Sandwich, Pizza, Fast Food"
+    },
+    {
+      "id": 18,
+      "name": "Jay Shree Sandwich",
+      "img": "https://b.zmtcdn.com/data/dish_photos/77f/6c63ae9b3316fe6e2c6cb274665e177f.jpg",
+      "category": "Sandwich, Pizza, Fast Food"
+    },
+    {
+      "id": 19,
+      "name": "Modi Sandwich & Pizza",
+      "img": "https://b.zmtcdn.com/data/dish_photos/ccc/b30a7bc3c34762315406503ddff64ccc.jpg",
+      "category": "Sandwich, Pizza, Fast Food"
+    },
+    {
+      "id": 20,
+      "name": "Collegian Sandwich",
+      "img": "https://b.zmtcdn.com/data/pictures/8/21630658/c51c2e6b5b9448361bf2e9c9431f2684_o2_featured_v2.jpg",
+      "category": "Sandwich, Pizza, Fast Food"
+    },
+    {
+      "id": 21,
+      "name": "Neelam Sandwich & Pizza",
+      "img": "https://b.zmtcdn.com/data/dish_photos/163/560a78220b6b070cb03f8f6b397bf163.jpg",
+      "category": "Sandwich, Pizza, Fast Food,"
+    },{
+      "id": 22,
+      "name": "Amazing Hyderabadi Dum Biryani",
+      "img": "https://b.zmtcdn.com/data/dish_photos/6c5/44f5dbd9dba1436b120dcdfef813d6c5.jpg",
+      "category": "North Indian, Chinese, Biryani"
+    },
+    {
+      "id": 23,
+      "name": "Behrouz Biryani",
+      "img": "https://b.zmtcdn.com/data/dish_photos/427/fddf6d6d36258da559bf341938f66427.jpeg",
+      "category": "North Indian, Chinese, Biryani"
+    },
+    {
+      "id": 24,
+      "name": "Dum Safar Biryani",
+      "img": "https://b.zmtcdn.com/data/dish_photos/03f/d2b9a9014937533f32f81b11b46e203f.jpg",
+      "category": "North Indian, Chinese, Biryani"
+    },
+    {
+      "id": 25,
+      "name": "Biryani Way & All Fry Items",
+      "img": "https://b.zmtcdn.com/data/pictures/0/20579390/fa8047c57f8a3c25db25e32841fc0de1_o2_featured_v2.jpg",
+      "category": "North Indian, Chinese, Biryani"
+    },
+    {
+      "id": 26,
+      "name": "A -1 Shalimar Biryani",
+      "img": "https://b.zmtcdn.com/data/pictures/2/21172682/cdfccef3d354e602b6ee4a4793f3bb6c_o2_featured_v2.jpg",
+      "category": "North Indian, Chinese, Biryani"
+    },
+    {
+      "id": 27,
+      "name": "Simran Chicken",
+      "img": "https://b.zmtcdn.com/data/pictures/0/21859530/6bee3be6c1c62416d7e6b18c94a306a3_o2_featured_v2.jpg",
+      "category": "North Indian, Chinese"
+    },
+    {
+      "id": 28,
+      "name": "Iqbal Hotel Since 1947 Chicken",
+      "img": "https://b.zmtcdn.com/data/dish_photos/65c/8ccfa9c9a508ffdb1e1ef28e6c32965c.jpg",
+      "category": "North Indian, Chinese"
+    },
+    {
+      "id": 29,
+      "name": "Daawat-E-Khaas Chicken",
+      "img": "https://b.zmtcdn.com/data/dish_photos/865/7989001965c06ee743d99a7cd4204865.jpg",
+      "category": "North Indian, Chinese"
+    },
+    {
+      "id": 30,
+      "name": "Shawarma Souk Chicken",
+      "img": "https://b.zmtcdn.com/data/dish_photos/1b8/6cf799efa8489de3c2de7e52ec4fb1b8.jpg",
+      "category": "North Indian, Chinese"
+    },
+    {
+      "id": 31,
+      "name": "Murgh-E-Matka Chicken",
+      "img": "https://b.zmtcdn.com/data/pictures/8/21013608/25c337ea4dcdfa01a72c9d5fd242f932_o2_featured_v2.jpg",
+      "category": "North Indian, Chinese"
     }
+    
   ]
 }
